@@ -51,7 +51,7 @@ I turn complex backend requirements into clean APIs, reliable systems, and pract
 
 My core stack is **Python, Django, Django REST Framework, Java, PostgreSQL, Redis, Docker, and AWS**, with **HTML, CSS, and JavaScript** for full-stack delivery. I care about secure APIs, database performance, testing, and maintainable architecture.
 
-I completed the **ALX Backend Web Development and AWS Cloud programs** and build AI agent workflows with **Amazon Bedrock, AgentCore, prompt engineering, tool calling, and RAG**.
+I'm building and learning in public while developing AI agent workflows with **Amazon Bedrock, AgentCore, prompt engineering, tool calling, and RAG**.
 
 I contribute to open source and am open to **backend, AI engineering, and software engineering roles — remote or onsite**.
 
@@ -130,7 +130,7 @@ Git-native CI regression testing and behavioural drift monitoring for LLM prompt
 
 [View repository](https://github.com/Ulricharmel001/promptdrift)
 
-### E-Commerce API — ALX Capstone
+### E-Commerce API — Capstone Project
 Production-style Django/DRF e-commerce backend with PostgreSQL, JWT authentication, product and category CRUD, filtering, sorting, pagination, Swagger/OpenAPI docs, Docker, and pytest.
 
 [View repository](https://github.com/Ulricharmel001/alx-project-nexus)
