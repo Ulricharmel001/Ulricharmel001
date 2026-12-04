@@ -47,17 +47,13 @@
 
 ## About Me
 
-I'm a backend developer and AI agent developer from Cameroon, focused on building scalable, secure, and cloud-ready systems.
+I turn complex backend requirements into clean APIs, reliable systems, and practical AI agents.
 
-My core background is in **Python, Django, Django REST Framework, Java, PostgreSQL, Redis, Docker, Linux, and AWS**. I also work with **HTML, CSS, and JavaScript** for frontend integration and full-stack delivery. I enjoy designing clean APIs, improving database performance, testing critical paths, and shipping backend systems that remain maintainable as they grow.
+My core stack is **Python, Django, Django REST Framework, Java, PostgreSQL, Redis, Docker, and AWS**, with **HTML, CSS, and JavaScript** for full-stack delivery. I care about secure APIs, database performance, testing, and maintainable architecture.
 
-I completed the **ALX Software Engineering Program in Backend Development** and continued building cloud and AI engineering skills through AWS programs. More recently, I have been working with **Amazon Bedrock, AgentCore, prompt engineering, tool calling, DynamoDB, and RAG patterns** to build useful AI agents.
+I completed the **ALX Backend Web Development and AWS Cloud programs** and build AI agent workflows with **Amazon Bedrock, AgentCore, prompt engineering, tool calling, and RAG**.
 
-I'm building my career in software engineering and **open source**, contributing where backend engineering, cloud infrastructure, and AI agents meet. I learn by building, sharing what I discover, and collaborating with other developers.
-
-- Currently building: backend platforms, AI agent workflows, and open-source contributions
-- Interested in: Python/Django, Java, AWS, AI agents, developer tools, and system design
-- Open to: backend engineering, AI engineering, and open-source collaboration
+I contribute to open source and am open to **backend, AI engineering, and software engineering roles — remote or onsite**.
 
 ---
 
@@ -134,8 +130,10 @@ Git-native CI regression testing and behavioural drift monitoring for LLM prompt
 
 [View repository](https://github.com/Ulricharmel001/promptdrift)
 
-### E-Commerce Capstone — ALX Backend Program
-Built an e-commerce application during the ALX Backend Web Development program, covering product catalog, authentication, order workflows, and REST API design with Django, DRF, PostgreSQL, HTML, CSS, and JavaScript.
+### E-Commerce API — ALX Capstone
+Production-style Django/DRF e-commerce backend with PostgreSQL, JWT authentication, product and category CRUD, filtering, sorting, pagination, Swagger/OpenAPI docs, Docker, and pytest.
+
+[View repository](https://github.com/Ulricharmel001/alx-project-nexus)
 
 ---
 
