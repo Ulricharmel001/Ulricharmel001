@@ -2,6 +2,12 @@
   <img src="./asset/profile.jpg" alt="Geyek Ulrich Armel Dahyebga" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/Ulricharmel001">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1100&color=38BDF8&center=true&vCenter=true&width=900&lines=Backend+Developer;AI+Agent+Developer;API+Builder;Open+Source+Contributor;Open+to+Remote+%26+Onsite" alt="Typing SVG" />
+  </a>
+</p>
+
 <h1 align="center">Hi, I'm Geyek Ulrich Armel Dahyebga</h1>
 
 <p align="center">
@@ -10,6 +16,19 @@
 
 <p align="center">
   I build reliable backend platforms, secure APIs, and practical AI agents.
+</p>
+
+<p align="center">
+  <img src="./asset/interests-slideshow.gif" alt="What I do: API development, backend engineering, AI agents, open source, and open to remote or onsite work" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/API%20Development-0EA5E9?style=for-the-badge&logo=swagger&logoColor=white" alt="API Development" />
+  <img src="https://img.shields.io/badge/Backend%20Engineering-F59E0B?style=for-the-badge&logo=django&logoColor=white" alt="Backend Engineering" />
+  <img src="https://img.shields.io/badge/AI%20Agents-22C55E?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/Open%20Source-A78BFA?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
+  <img src="https://img.shields.io/badge/Open%20to-Remote-F43F5E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open to Remote" />
+  <img src="https://img.shields.io/badge/Open%20to-Onsite-2DD4BF?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Open to Onsite" />
 </p>
 
 <p align="center">
