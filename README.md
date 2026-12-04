@@ -47,11 +47,13 @@
 
 ## About Me
 
-I build backend systems and AI agents that turn complex requirements into reliable products.
+Hey, I'm Geyek Ulrich Armel, a Software Engineer and AI Agent Engineer passionate about building intelligent, scalable, and impactful software solutions.
 
-My core stack is **Python, Django, Django REST Framework, Java, PostgreSQL, Redis, Docker, and AWS**, with **HTML, CSS, and JavaScript** for full-stack delivery. I focus on secure APIs, database performance, testing, and maintainable architecture.
+I work primarily with Python, Django, Django REST Framework, and PostgreSQL, while exploring AI engineering, autonomous agents, and cloud technologies.
 
-I'm building and learning in public, creating AI agent workflows with **Amazon Bedrock, AgentCore, prompt engineering, tool calling, and RAG**. I contribute to open source and am open to **backend, AI engineering, and software engineering roles — remote or onsite**.
+I'm a problem solver who enjoys tackling complex challenges, turning ideas into reality, and contributing to open-source projects. I believe in continuous learning, meaningful collaboration, and using technology to make a difference.
+
+**Build. Innovate. Contribute. Repeat.**
 
 ---
 
