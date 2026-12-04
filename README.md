@@ -47,13 +47,11 @@
 
 ## About Me
 
-I turn complex backend requirements into clean APIs, reliable systems, and practical AI agents.
+I build backend systems and AI agents that turn complex requirements into reliable products.
 
-My core stack is **Python, Django, Django REST Framework, Java, PostgreSQL, Redis, Docker, and AWS**, with **HTML, CSS, and JavaScript** for full-stack delivery. I care about secure APIs, database performance, testing, and maintainable architecture.
+My core stack is **Python, Django, Django REST Framework, Java, PostgreSQL, Redis, Docker, and AWS**, with **HTML, CSS, and JavaScript** for full-stack delivery. I focus on secure APIs, database performance, testing, and maintainable architecture.
 
-I'm building and learning in public while developing AI agent workflows with **Amazon Bedrock, AgentCore, prompt engineering, tool calling, and RAG**.
-
-I contribute to open source and am open to **backend, AI engineering, and software engineering roles — remote or onsite**.
+I'm building and learning in public, creating AI agent workflows with **Amazon Bedrock, AgentCore, prompt engineering, tool calling, and RAG**. I contribute to open source and am open to **backend, AI engineering, and software engineering roles — remote or onsite**.
 
 ---
 
