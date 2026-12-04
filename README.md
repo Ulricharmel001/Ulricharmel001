@@ -49,7 +49,7 @@
 
 I'm a backend developer and AI agent developer from Cameroon, focused on building scalable, secure, and cloud-ready systems.
 
-My core background is in **Python, Django, Django REST Framework, Java, PostgreSQL, Redis, Docker, Linux, and AWS**. I enjoy designing clean APIs, improving database performance, testing critical paths, and shipping backend systems that remain maintainable as they grow.
+My core background is in **Python, Django, Django REST Framework, Java, PostgreSQL, Redis, Docker, Linux, and AWS**. I also work with **HTML, CSS, and JavaScript** for frontend integration and full-stack delivery. I enjoy designing clean APIs, improving database performance, testing critical paths, and shipping backend systems that remain maintainable as they grow.
 
 I completed the **ALX Software Engineering Program in Backend Development** and continued building cloud and AI engineering skills through AWS programs. More recently, I have been working with **Amazon Bedrock, AgentCore, prompt engineering, tool calling, DynamoDB, and RAG patterns** to build useful AI agents.
 
@@ -69,6 +69,12 @@ I'm building my career in software engineering and **open source**, contributing
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+
+### Frontend
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### Backend and APIs
 
@@ -128,10 +134,8 @@ Git-native CI regression testing and behavioural drift monitoring for LLM prompt
 
 [View repository](https://github.com/Ulricharmel001/promptdrift)
 
-### SkillBridge
-Hackathon project connecting schools, students, and companies with internship and externship opportunities.
-
-[View repository](https://github.com/Ulricharmel001/Skill_Bridge_project)
+### E-Commerce Capstone — ALX Backend Program
+Built an e-commerce application during the ALX Backend Web Development program, covering product catalog, authentication, order workflows, and REST API design with Django, DRF, PostgreSQL, HTML, CSS, and JavaScript.
 
 ---
 
